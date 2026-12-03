@@ -1,85 +1,77 @@
-```html
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=E8A0BF&height=190&section=header&text=WELCOME!&fontSize=52&fontColor=FFFFFF&fontAlignY=45&desc=HADASSA%20XAVIER%20%7C%20DEVELOPMENT%20%7C%20TECHNOLOGY&descSize=13&descAlignY=68&descColor=FFFFFF" />
-
-<br>
-
-**Estudante de Desenvolvimento de Sistemas**
-
-*Transformando curiosidade em conhecimento e ideias em projetos.*
-
-<br>
-
-</div>
-
-## 01. About me
-
-Olá! Sou Hadassa Xavier, estudante do Ensino Médio integrado ao curso técnico de Desenvolvimento de Sistemas na EEEP Maria Carmem.
-
-Atualmente, estou aprofundando meus conhecimentos em Python por meio do Visual Studio Code, estudando lógica de programação e desenvolvendo minhas primeiras experiências com código.
-
-Também possuo formação em inglês nível B1 (intermediário).
-
-Meu objetivo é evoluir constantemente, explorar novas tecnologias e construir uma carreira na área de TI.
-
-## 02. Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:BCD7F0,50:8FB8E8,100:648FC5&height=230&section=header&text=ANA%20HADASSA&fontSize=65&fontColor=FFFFFF&fontAlignY=45&stroke=FFFFFF&strokeWidth=1&desc=SYSTEMS%20DEVELOPMENT%20%7C%20TECHNOLOGY&descSize=15&descAlignY=68&descColor=FFFFFF" />
+
+### Systems Development Student
+
+*Turning curiosity into knowledge and ideas into projects.*
 
 </div>
 
-## 03. GitHub statistics
+---
+
+## 01. About Me
+
+Hello! I'm **Ana Hadassa**, a high school student currently pursuing a technical degree in **Systems Development** at EEEP Maria Carmem.
+
+I'm currently expanding my programming knowledge, focusing on Python, programming logic, and software development.
+
+I also have an **Intermediate English Certificate (B1 level)**.
+
+I'm passionate about technology, continuous learning, and discovering new possibilities in software development.
+
+## 02. Tech Stack
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8A0BF&icon_color=E8A0BF&text_color=FFFFFF&ring_color=E8A0BF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=FFFFFF" />
+<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=light" />
 
 </div>
 
-## 04. Currently learning
+## 04. Currently Learning
 
 - Python
-- Programming logic
-- Systems development
+- Programming Logic
+- Systems Development
 - Git and GitHub
 
 ## 05. Education & Languages
 
-- **Technical course:** Systems Development
-- **Institution:** EEEP Maria Carmem
-- **English:** B1 – Intermediate
+| Category | Information |
+|---|---|
+| Education | High School |
+| Technical Degree | Systems Development |
+| Institution | EEEP Maria Carmem |
+| English Level | B1 – Intermediate |
 
-## 06. Contact
+## 06. Goals
+
+- Improve my programming skills.
+- Build personal projects.
+- Explore new technologies.
+- Expand my knowledge of software development.
+- Build a career in Information Technology.
+
+## 07. Get in Touch
 
 <div align="center">
 
 <a href="mailto:hadassaxavierr01@gmail.com">
-<img src="https://img.shields.io/badge/Email-E8A0BF?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-9BBFE0?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://instagram.com/hadsszx_">
-<img src="https://img.shields.io/badge/Instagram-E8A0BF?style=for-the-badge&logo=instagram&logoColor=white" />
+<img src="https://img.shields.io/badge/INSTAGRAM-9BBFE0?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
-</div>
+<br><br>
 
-## 07. My goals
+<sub>Feel free to connect with me!</sub>
 
-- Improve my programming skills.
-- Develop personal projects.
-- Learn new technologies.
-- Build my professional career in IT.
+<br><br>
 
-<br>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=E8A0BF&height=90&section=footer&text=ALWAYS%20LEARNING&fontSize=22&fontColor=FFFFFF&fontAlignY=55" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=9BBFE0&height=100&section=footer&text=SMALL%20STEPS%2C%20ENDLESS%20POSSIBILITIES&fontSize=20&fontColor=FFFFFF&fontAlignY=55" />
 
 </div>
 ```
